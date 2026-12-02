@@ -607,7 +607,7 @@ export const PortfolioContent = {
       {
         name: "GitHub",
         icon: "https://cdn.simpleicons.org/github/ffffff",
-        url: "https://github.com/will2022",
+        url: "https://github.com/prime-consult",
       },
       {
         name: "LinkedIn",

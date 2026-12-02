@@ -1,0 +1,155 @@
+/* Scoped Toptal badge — all selectors under .toptal-badge */
+
+.toptal-badge {
+  --tb-blue: #204ecf;
+  --tb-blue-deep: #0f2f8f;
+  --tb-blue-border: #6ea0ff;
+  --tb-blue-glow: rgba(32, 78, 207, 0.45);
+  --tb-white: #ffffff;
+  --tb-width: min(100%, 220px);
+
+  position: relative;
+  width: var(--tb-width);
+  max-width: 100%;
+  isolation: isolate;
+  font-family:
+    "Inter",
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  color: var(--tb-white);
+  filter: drop-shadow(0 12px 28px var(--tb-blue-glow));
+}
+
+.toptal-badge__hex {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(160deg, var(--tb-blue) 0%, var(--tb-blue-deep) 100%);
+  clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+  border: none;
+  box-shadow: inset 0 0 0 2px var(--tb-blue-border);
+}
+
+.toptal-badge__hex::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.35);
+  pointer-events: none;
+}
+
+.toptal-badge__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 2.1rem 1.25rem 1.6rem;
+  text-align: center;
+  min-height: 260px;
+}
+
+.toptal-badge__star {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+}
+
+.toptal-badge__heading {
+  margin: 0;
+  font-size: clamp(0.78rem, 2.4vw, 0.92rem);
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  line-height: 1.25;
+  text-transform: uppercase;
+  color: var(--tb-white);
+}
+
+.toptal-badge__vetted {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  margin-top: 0.15rem;
+}
+
+.toptal-badge__vetted-label {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.toptal-badge__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--tb-white);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+.toptal-badge__mark {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.toptal-badge__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.55rem;
+  min-width: 7.5rem;
+  padding: 0.55rem 1.15rem;
+  border-radius: 999px;
+  background: var(--tb-white);
+  color: var(--tb-blue-deep);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.toptal-badge__cta:hover,
+.toptal-badge__cta:focus-visible {
+  background: #f2f6ff;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+  outline: none;
+}
+
+.toptal-badge__cta:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+  .toptal-badge {
+    --tb-width: min(100%, 180px);
+    margin-inline: auto;
+  }
+
+  .toptal-badge__inner {
+    min-height: 220px;
+    padding: 1.7rem 1rem 1.35rem;
+    gap: 0.45rem;
+  }
+
+  .toptal-badge__star {
+    width: 34px;
+    height: 34px;
+  }
+}

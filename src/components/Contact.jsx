@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { useState, useEffect, useCallback } from "react";
 import emailjs from "@emailjs/browser";
 import PortfolioContent from "../data/PortfolioContent";
+import { TOPTAL_PROFILE_URL } from "./ToptalBadge";
 import "../styles/Contact.css";
 
 export default function Contact() {
@@ -311,6 +312,18 @@ export default function Contact() {
                 </div>
               </div>
             ))}
+
+            <div className="hiring-links">
+              <h4>Hire me</h4>
+              <a
+                className="hire-toptal-link"
+                href={TOPTAL_PROFILE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Hire me on Toptal
+              </a>
+            </div>
 
             <div className="social-links">
               <h4>Connect with me</h4>

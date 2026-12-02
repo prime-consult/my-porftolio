@@ -604,6 +604,11 @@
   box-shadow: 0 8px 30px rgba(186, 128, 255, 0.1);
 }
 
+.hero-toptal-badge {
+  margin-top: 28px;
+  max-width: 220px;
+}
+
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -810,6 +815,11 @@
   .btn-secondary {
     width: 100%;
     justify-content: center;
+  }
+
+  .hero-toptal-badge {
+    margin-inline: auto;
+    max-width: 180px;
   }
 
   .orb-1,

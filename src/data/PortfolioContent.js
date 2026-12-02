@@ -39,7 +39,7 @@ export const PortfolioContent = {
     buttons: {
       primary: "Let's talk",
       secondary: "View work",
-      toptal: "Toptal profile",
+      toptal: "Hire me on Toptal",
     },
     toptal: "https://www.toptal.com/developers/resume/william-hein#WaovPQ",
     stats: [

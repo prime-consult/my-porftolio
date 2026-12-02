@@ -9,6 +9,7 @@ import {
 } from "@react-three/drei";
 import { Suspense, useRef, useState, useEffect } from "react";
 import PortfolioContent from "../data/PortfolioContent";
+import ToptalBadge from "./ToptalBadge";
 import "../styles/Hero.css";
 
 function Avatar3D() {
@@ -208,6 +209,15 @@ export default function Hero() {
               >
                 {hero.buttons.toptal}
               </a>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.35 }}
+              className="hero-toptal-badge"
+            >
+              <ToptalBadge />
             </motion.div>
           </div>
 
